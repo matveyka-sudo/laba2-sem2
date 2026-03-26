@@ -1,5 +1,3 @@
-from datetime import datetime
-
 from src.generator import Generator
 from src.models import Task
 def main() -> None:
