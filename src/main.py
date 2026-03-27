@@ -7,7 +7,7 @@ def main() -> None:
     """
     generator = Generator()
     for task in generator.generator():
-        print(task)
+        print(task.id,task.description,task.priority,task.status,task.time,task.readiness_to_perform)
 
 if __name__ == "__main__":
     main()

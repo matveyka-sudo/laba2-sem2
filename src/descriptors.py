@@ -1,4 +1,4 @@
-from Exceptions import IdException, DescriptionException, PriorityException, StatusException, TimeException
+from src.Exceptions import IdException, DescriptionException, PriorityException, StatusException, TimeException
 from datetime import datetime
 from src.logger import logger
 
@@ -8,7 +8,7 @@ class DescriptorId:
         self.private_name = '_'+name
 
 
-    def __get__(self,owner,instance)->int:
+    def __get__(self,instance,owner)->int:
         '''получаем значение айди'''
         logger.info("get id")
         if instance is None:
@@ -39,7 +39,7 @@ class DescriptorId:
         raise IdException("You can't delete task IDs")
 
 class DescriptorDescription:
-    def _set_name__(self,owner,name:str)->None:
+    def __set_name__(self,owner,name:str)->None:
         self.name = name
         self.private_name = '_'+name
 

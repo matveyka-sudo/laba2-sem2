@@ -1,6 +1,6 @@
 from datetime import datetime
 
-from descriptors import DescriptorId, DescriptorDescription, DescriptorPriority, DescriptorStatus, DescriptorTime
+from src.descriptors import DescriptorId, DescriptorDescription, DescriptorPriority, DescriptorStatus, DescriptorTime
 from dataclasses import dataclass
 
 
